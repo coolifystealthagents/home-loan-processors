@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/borrower-document-support",
+        "title": "Borrower document support",
+        "image": "/refresh-20261112/service0.webp"
+      },
+      {
+        "path": "/services/condition-tracking-support",
+        "title": "Condition tracking support",
+        "image": "/refresh-20261112/service4.webp"
+      },
+      {
+        "path": "/services/document-compliance-review",
+        "title": "Mortgage Document Compliance Review",
+        "image": "/service-photos/document-compliance-review.webp"
+      },
+      {
+        "path": "/services/document-version-control",
+        "title": "Mortgage Document Version Control",
+        "image": "/service-photos/document-version-control.webp"
+      },
+      {
+        "path": "/services/pipeline-analytics",
+        "title": "Mortgage Loan Pipeline Analytics",
+        "image": "/service-photos/pipeline-analytics.webp"
+      },
+      {
+        "path": "/services/loan-status-reporting",
+        "title": "Mortgage Loan Status Reporting",
+        "image": "/service-photos/loan-status-reporting.webp"
+      },
+      {
+        "path": "/services/pipeline-records",
+        "title": "Pipeline record support",
+        "image": "/refresh-20261112/service2.webp"
+      },
+      {
+        "path": "/services/post-closing-document-support",
+        "title": "Post-closing document support",
+        "image": "/refresh-20261112/service6.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/borrower-follow-up",
+        "title": "Borrower follow up support",
+        "image": "/refresh-20261112/service3.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/closing-preparation",
+        "title": "Closing preparation support",
+        "image": "/refresh-20261112/service5-v2.webp"
+      },
+      {
+        "path": "/services/loan-file-indexing",
+        "title": "Loan file indexing",
+        "image": "/refresh-20261112/service1.webp"
+      },
+      {
+        "path": "/services/loan-file-quality-control",
+        "title": "Loan File Quality Control Services",
+        "image": "/service-photos/loan-file-quality-control.webp"
+      },
+      {
+        "path": "/services/file-error-resolution",
+        "title": "Mortgage Loan File Error Resolution",
+        "image": "/service-photos/file-error-resolution.webp"
+      },
+      {
+        "path": "/services/remote-loan-processing",
+        "title": "Remote Mortgage Loan Processing Support",
+        "image": "/service-photos/remote-loan-processing.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/loan-processor-training",
+        "title": "Mortgage Loan Processor Training Materials",
+        "image": "/service-photos/loan-processor-training.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/mortgage-inbox-coordination",
+        "title": "Mortgage inbox coordination",
+        "image": "/refresh-20261112/service7.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/workflow-automation",
+        "title": "Mortgage Loan Processor Workflow Automation",
+        "image": "/service-photos/workflow-automation.webp"
+      }
+    ]
+  }
+]

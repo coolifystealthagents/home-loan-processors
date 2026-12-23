@@ -1,0 +1,72 @@
+{
+  "heading": "Clear support at every loan handoff.",
+  "intro": "Keep borrower document requests, received conditions, processing records and review handoffs organized. Build a defined support role around your lending team’s existing procedures.",
+  "directory": "Home loan processing services",
+  "dirIntro": "Find the document or coordination workflow that slows your processing team.",
+  "scopeTitle": "Organize the loan file for the next reviewer.",
+  "scopeIntro": "Loan processing depends on source documents, current versions, open conditions and accountable handoffs. Define the requirements and review roles before delegating the queue.",
+  "scope": [
+    [
+      "Borrower and document administration",
+      "Track approved requests, received documents, versions and follow-up requirements."
+    ],
+    [
+      "Processing and coordination",
+      "Maintain condition trackers, deadlines and review queues with a clear owner for unresolved items."
+    ],
+    [
+      "Decisions stay with lending professionals",
+      "Underwriting, loan eligibility, credit judgments, statutory disclosures and final lending decisions remain with authorized personnel."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the loan workflow",
+      "Identify file types, required fields, source systems and review checkpoints."
+    ],
+    [
+      "Match processing experience",
+      "Discuss the queue, loan team coverage and relevant administrative work."
+    ],
+    [
+      "Set up the handoffs",
+      "Use approved access, document naming and escalation instructions for an initial sample."
+    ],
+    [
+      "Review the file quality",
+      "Check accuracy, unresolved conditions and handoff timing before increasing volume."
+    ]
+  ],
+  "faq": [
+    [
+      "Can we begin with one processing workflow?",
+      "Yes. Agree on a defined document or condition-tracking queue and a named reviewer before adding related work."
+    ],
+    [
+      "How does the assistant work with our loan systems?",
+      "Confirm the tools, approved account permissions and handoff requirements during onboarding."
+    ],
+    [
+      "Can the assistant approve mortgage conditions?",
+      "Condition records and supporting documents can be prepared for review. Lending decisions and condition approvals remain with authorized personnel."
+    ],
+    [
+      "What should we bring to the first conversation?",
+      "Describe the loan file workflow, recurring tasks, expected volume and review standard. Use a redacted example if helpful."
+    ]
+  ],
+  "close": [
+    "Make the next loan handoff clearer.",
+    "Discuss your processing queue, the recurring document work and the approval boundaries your team requires."
+  ],
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Real estate agent discussing property paperwork with a couple on a porch.",
+    "width": 1320,
+    "height": 880
+  },
+  "faqIntro": "Review the document workflow, approved systems and lending-team handoff.",
+  "heroId": "",
+  "ctaId": ""
+}

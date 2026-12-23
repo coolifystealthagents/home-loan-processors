@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/borrower-document-support",
+        "title": "Borrower document support",
+        "description": "Keep approved document requests, receipt status, and review handoffs organized.",
+        "image": "/service-overview/61f8281957da.webp"
+      },
+      {
+        "path": "/services/condition-tracking-support",
+        "title": "Condition tracking support",
+        "description": "Maintain visible records of requested and received conditions.",
+        "image": "/service-overview/3d6668139e61.webp"
+      },
+      {
+        "path": "/services/document-compliance-review",
+        "title": "Mortgage Document Compliance Review",
+        "description": "Thorough review of mortgage documents for compliance, identification and reporting of compliance gaps.",
+        "image": "/service-overview/f0efbf2f851a.webp"
+      },
+      {
+        "path": "/services/document-version-control",
+        "title": "Mortgage Document Version Control",
+        "description": "Systematic tracking of document versions and revisions, secure storage and retrieval of all document iterations.",
+        "image": "/service-overview/bb629accc585.webp"
+      },
+      {
+        "path": "/services/pipeline-analytics",
+        "title": "Mortgage Loan Pipeline Analytics",
+        "description": "Detailed reports on loan pipeline status and progress, identification of bottlenecks and performance trends.",
+        "image": "/service-overview/c4529c522705.webp"
+      },
+      {
+        "path": "/services/loan-status-reporting",
+        "title": "Mortgage Loan Status Reporting",
+        "description": "Regular status reports on loan processing stages, customized reporting formats to meet client needs.",
+        "image": "/service-overview/683d30402908.webp"
+      },
+      {
+        "path": "/services/pipeline-records",
+        "title": "Pipeline record support",
+        "description": "Keep approved milestones, ownership, and next actions accurate.",
+        "image": "/service-overview/dc6e5ff7af99.webp"
+      },
+      {
+        "path": "/services/post-closing-document-support",
+        "title": "Post-closing document support",
+        "description": "Organize trailing documents, receipt status, and post-closing file handoffs.",
+        "image": "/service-overview/2634dc2f965d.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/borrower-follow-up",
+        "title": "Borrower follow up support",
+        "description": "Handle routine approved communication with clear escalation.",
+        "image": "/service-overview/05d9e4e45e2d.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/closing-preparation",
+        "title": "Closing preparation support",
+        "description": "Organize milestone records and review-ready closing packets.",
+        "image": "/service-overview/24ec0da7bd90.webp"
+      },
+      {
+        "path": "/services/loan-file-indexing",
+        "title": "Loan file indexing",
+        "description": "Maintain clear document names, locations, versions, and review status.",
+        "image": "/service-overview/f4cbb052e337.webp"
+      },
+      {
+        "path": "/services/loan-file-quality-control",
+        "title": "Loan File Quality Control Services",
+        "description": "Comprehensive quality control audits of loan files, identification of missing or incomplete documents.",
+        "image": "/service-overview/e167101ae5b4.webp"
+      },
+      {
+        "path": "/services/file-error-resolution",
+        "title": "Mortgage Loan File Error Resolution",
+        "description": "Comprehensive review of loan files to detect errors, correction and documentation of identified errors.",
+        "image": "/service-overview/520052592a16.webp"
+      },
+      {
+        "path": "/services/remote-loan-processing",
+        "title": "Remote Mortgage Loan Processing Support",
+        "description": "Remote handling of loan file indexing and updates, condition tracking and borrower follow-up.",
+        "image": "/service-overview/16a54c2bc7bd.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/loan-processor-training",
+        "title": "Mortgage Loan Processor Training Materials",
+        "description": "Comprehensive training modules covering mortgage loan processing fundamentals, step-by-step guides and checklists for loan processor tasks.",
+        "image": "/service-overview/75a3454f65d4.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/mortgage-inbox-coordination",
+        "title": "Mortgage inbox coordination",
+        "description": "Keep routine mortgage messages connected to the right file, owner, and next step.",
+        "image": "/service-overview/9fa6c2e03003.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/workflow-automation",
+        "title": "Mortgage Loan Processor Workflow Automation",
+        "description": "Implementation of automated workflows for loan processing tasks, integration with existing mortgage processing systems.",
+        "image": "/service-overview/418f8000b43e.webp"
+      }
+    ]
+  }
+]

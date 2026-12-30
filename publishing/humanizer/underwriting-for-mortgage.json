@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "underwriting-for-mortgage",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/underwriting-for-mortgage.before.md",
+  "before_sha256": "d2dff1d8071d9069ad39b0a08e35aa3082a9d8ce05de56a63aa9e14fd89e7c2c",
+  "audit_path": "publishing/humanizer/underwriting-for-mortgage.audit.md",
+  "final_path": "publishing/humanizer/underwriting-for-mortgage.md",
+  "final_sha256": "441d23b97359d4fae632a3ca85602b50b1e6fedea9d74c394ba0254071fe63ef",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What is the Mortgage Underwriting Process?",
+    "Definition and purpose of mortgage underwriting",
+    "Step-by-step overview of the underwriting process",
+    "Key criteria underwriters evaluate (credit, income, assets)",
+    "Common documentation required during underwriting",
+    "Factors that can delay or expedite underwriting",
+    "How underwriting decisions impact loan approval",
+    "Common questions answered",
+    "What documents are essential for mortgage underwriting?",
+    "How long does the underwriting process typically take?",
+    "What happens if an underwriter requests additional information?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

@@ -9,7 +9,7 @@ type TocItem = {
   id?: string;
 };
 
-export function ArticleToc({ items }: { items: TocItem[] }) {
+export function ArticleToc({ items, variant }: { items: TocItem[]; variant?: 'rail' | 'mobile' }) {
   const resolved = items.map((item) => ({ ...item, id: item.id ?? headingId(item.label) }));
   const idKey = resolved.map((item) => item.id).join('|');
   const [active, setActive] = useState(resolved[0]?.id ?? '');
@@ -47,17 +47,6 @@ export function ArticleToc({ items }: { items: TocItem[] }) {
     };
   }, [idKey]);
 
-  useEffect(() => {
-    const activeLink = navRef.current?.querySelector<HTMLAnchorElement>('[aria-current="location"]');
-    if (activeLink && navRef.current) {
-      const linkTop = activeLink.offsetTop;
-      const linkBottom = linkTop + activeLink.offsetHeight;
-      if (linkTop < navRef.current.scrollTop || linkBottom > navRef.current.scrollTop + navRef.current.clientHeight) {
-        navRef.current.scrollTo({ top: Math.max(0, linkTop - 24), behavior: 'smooth' });
-      }
-    }
-  }, [active]);
-
   const list = (
     <ol>
       {resolved.map((item, index) => (
@@ -74,17 +63,23 @@ export function ArticleToc({ items }: { items: TocItem[] }) {
     </ol>
   );
 
-  return (
-    <>
-      <nav className={styles.toc} aria-label="Table of contents" ref={navRef}>
-        <p className={styles.railLabel}>Table of contents</p>
-        {list}
-        <a className={styles.backToTop} href="#article-top">Back to top</a>
-      </nav>
-      <details className={styles.mobileToc}>
-        <summary>Contents <span>{resolved.length} sections</span></summary>
-        <nav aria-label="Table of contents mobile">{list}</nav>
-      </details>
-    </>
+  const mobileToc = (
+    <details className={styles.mobileToc}>
+      <summary>Contents <span>{resolved.length} sections</span></summary>
+      <nav aria-label="Table of contents mobile">{list}</nav>
+    </details>
   );
+
+  const railToc = (
+    <nav className={styles.toc} aria-label="Table of contents" ref={navRef}>
+      <p className={styles.railLabel}>Table of contents</p>
+      {list}
+    </nav>
+  );
+
+  if (variant === 'mobile') return mobileToc;
+
+  if (variant === 'rail') return railToc;
+
+  return <>{railToc}{mobileToc}</>;
 }

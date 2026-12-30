@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "mortgage-documents",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/mortgage-documents.before.md",
+  "before_sha256": "fdc1a22968be77966b5ee3b0eb028594249532a267aa7513c7a4d79041cf7798",
+  "audit_path": "publishing/humanizer/mortgage-documents.audit.md",
+  "final_path": "publishing/humanizer/mortgage-documents.md",
+  "final_sha256": "92e8a16ec614e0cf86c4c891271eaa55fd892e48302cb7f32f08929a29008d16",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Mortgage Approval Documents You Need to Know",
+    "Key Documents Required for Mortgage Approval",
+    "How to Gather and Organize Your Paperwork",
+    "Common Mistakes to Avoid with Mortgage Documents",
+    "Tips for a Smooth Approval Process",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
